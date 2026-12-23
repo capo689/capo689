@@ -20,6 +20,12 @@ I build AI agents and business applications with the teams who use them. We iden
 | [Bandboard](https://github.com/capo689/Cornell) | A synthetic operations demo. [Who can take the assignment?](https://github.com/capo689/Cornell/blob/main/apps/api/src/business-rules.spec.ts) Then [how the background work is verified](https://github.com/capo689/Cornell/blob/main/scripts/verify-async-workflow.sh). |
 | [Agent Exchange](https://github.com/capo689/Agent-Exchange) | [Trading logic](https://github.com/capo689/Agent-Exchange/blob/main/src/trades.js) and [API tests](https://github.com/capo689/Agent-Exchange/blob/main/test/api.test.js) for agent transactions. |
 
+## Try it without API keys
+
+[Review a scheduling change](https://github.com/capo689/approval-workflow-example) in TypeScript. A coordinator moves an event while another change is pending. The first approval expires. [Five tests](https://github.com/capo689/approval-workflow-example/blob/main/tests/workflow.test.ts) cover invalid input, rejection, edits, duplicate submissions and undo.
+
+[BookLite](https://github.com/capo689/BookLite) follows a draft through approval and simulated delivery. [VRT2](https://github.com/capo689/VRT2) shows what stops a research report when the evidence is incomplete. [AuScan](https://github.com/capo689/auscan) shows how similar colors can mislead a terrain comparison.
+
 ## Other shipped work
 
 [Nani Accounting](https://adamcagle.com/apps#nani) · Rust, Tauri and React  
