@@ -2,7 +2,7 @@
 
 **AI Engineer & Enablement Consultant** · Bend, Oregon
 
-I build AI agents and business applications with the teams who use them. We identify the repetitive work and decide which changes need a person’s approval. I design the workflow, write the code and stay involved through launch and support.
+I’m looking for a full-time role in AI engineering or enablement. I introduced generative AI at Agency689 in 2022 and now build AI agents and business applications with the teams who use them. We identify the repetitive work and decide which changes need a person’s approval. I design the workflow, write the code and stay involved through launch and support.
 
 [Portfolio](https://adamcagle.com) · [Résumé](https://adamcagle.com/resume) · [LinkedIn](https://www.linkedin.com/in/adamcagle/) · [Contact](https://adamcagle.com/contact)
 
