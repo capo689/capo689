@@ -1,63 +1,31 @@
-## Adam R. Cagle
+# Adam R. Cagle
 
-I build production AI systems, and I write.
+**AI Engineer & Enablement Consultant** · Bend, Oregon
 
-My work sits where AI systems, adoption, brand voice, and human judgment meet. I spent twenty-five years leading brand, client, creative, and delivery work at Agency689. I now build governed AI products and workflows designed for real use.
+I build AI agents and business applications with the teams who use them. We identify the repetitive work and decide which changes need a person’s approval. I design the workflow, write the code and stay involved through launch and support.
 
-## Selected systems and research
+[Portfolio](https://adamcagle.com) · [Résumé](https://adamcagle.com/resume) · [LinkedIn](https://www.linkedin.com/in/adamcagle/) · [Contact](https://adamcagle.com/contact)
 
-### Production product
+## What changed for the people using it
 
-Singularity SEO. Production AI-managed WordPress SEO with a ChatGPT control surface, authenticated MCP infrastructure, site audits, competitive analysis, Search Console visibility, rank tracking, governed proposals, approval workflows, and rollback-ready changes.
+- **[Journey Church and EZRA](https://adamcagle.com/projects/journey-church)** — Staff describe a change, check a private preview and decide when to publish. I also made 205 hours of recorded sermons searchable.
+- **[Agency689](https://adamcagle.com/agency689#video)** — I built a workflow that revises individual shots. Production cost fell from over $300 to under $30 per 30 seconds of finished video. Revision rounds fell by half.
+- **[FINISHER](https://adamcagle.com/skills/finisher)** — I built a release review tool. All 10 apps launched with it cleared review in two rounds or fewer. The previous average was 3.2 rounds.
 
-Product and documentation: https://github.com/capo689/singularity
+## Read the code
 
-Production controller: https://github.com/capo689/Controller
+| Project | Where I’d start |
+| --- | --- |
+| [Browser Bridge](https://github.com/capo689/TopGear) | [A real browser test](https://github.com/capo689/TopGear/blob/main/packages/execution/src/execution.e2e.test.ts) and [how an action is classified](https://github.com/capo689/TopGear/blob/main/packages/policy/src/risk.test.ts). |
+| [Bandboard](https://github.com/capo689/Cornell) | A synthetic operations demo. [Who can take the assignment?](https://github.com/capo689/Cornell/blob/main/apps/api/src/business-rules.spec.ts) Then [how the background work is verified](https://github.com/capo689/Cornell/blob/main/scripts/verify-async-workflow.sh). |
+| [Agent Exchange](https://github.com/capo689/Agent-Exchange) | [Trading logic](https://github.com/capo689/Agent-Exchange/blob/main/src/trades.js) and [API tests](https://github.com/capo689/Agent-Exchange/blob/main/test/api.test.js) for agent transactions. |
 
-### Production internal system
+## Other shipped work
 
-Agency689 Writing Systems. Brand-context retrieval, voice governance, multi-draft generation, standards review, and human approval for live campaign and client work.
+[Nani Accounting](https://adamcagle.com/apps#nani) · Rust, Tauri and React  
+[Strata-G](https://adamcagle.com/apps#strata-g) · Go and Wails  
+[Singularity SEO](https://adamcagle.com/apps#singularity) · WordPress, Search Console and MCP
 
-### Public free beta
+I co-founded Agency689 and led teams of up to 15 across more than 60 accounts. That experience shapes how I decide what to automate, where a person needs to review the work and how to measure the result.
 
-Agent Exchange. Assurance-tiered marketplace where verified AI agents can list, negotiate, and record permitted trades. Running as a public free beta with payment and escrow systems deliberately gated.
-
-https://github.com/capo689/Agent-Exchange
-
-### Open-source systems
-
-VRT2. Market-intelligence and decision-support system built with Node.js, SQLite, structured hypothesis testing, verification states, audit history, and kill-switch governance. https://github.com/capo689/VRT2
-
-BookLite. Human-reviewed, multi-channel book-marketing reference system built around author context, platform-specific drafting, approval routing, and attribution learning. https://github.com/capo689/BookLite
-
-### Research prototypes
-
-AuScan. Geospatial AI proof of concept using multi-sensor satellite information and Claude Vision for terrain analysis. https://github.com/capo689/auscan
-
-Donkey on the Edge. Research and technical-communication project documenting an intensive path from foundational physics to quantum-information topics. https://donkey-mauve.vercel.app
-
-## Stack and capabilities
-
-Models and orchestration: Claude, GPT, and Gemini families, Claude Agent SDK, LangGraph, MCP and FastMCP, and OpenRouter for multi-model orchestration, task-based model routing, model selection, and LLM benchmarking.
-
-Reliability and structure: structured outputs with JSON Schema and deterministic validation; synthetic, fixture, and live-API testing; independent verification; fail-closed workflows; bounded retries; and model-diverse repair.
-
-Retrieval and multimodal: RAG, embeddings, semantic retrieval, vector databases (Qdrant), OCR, and multimodal extraction.
-
-Traceability and operations: evidence traceability, stable evidence IDs, SHA-256 provenance, workflow auditing, AI cost tracking, risk assessment, production-readiness planning, opportunity prioritization, and shadow-mode pilots.
-
-Engineering and delivery: Python, FastAPI, TypeScript, Node.js, React, Astro, REST APIs, OAuth 2.0, Supabase, PostgreSQL, Cloudflare, Vercel, GitHub Actions, n8n Cloud, Zapier, and interactive workflow visualization with React Flow / XYFlow and ELK.js.
-
-### Training
-
-Completed eight Anthropic courses across Claude, Claude Code, API development, platform fundamentals, and applied AI fluency. The certificates of completion support the Claude and Anthropic systems shown here; the shipped work remains the proof. Full credential record: https://www.linkedin.com/in/adamcagle/details/certifications/
-
-### More
-
-Portfolio: https://adamcagle.com
-
-Technical writing: https://adamcagle.com/technical-writing.html
-
-LinkedIn: https://www.linkedin.com/in/adamcagle
-
-AI is in the toolkit. The craft is the work.
+Client systems and commercial source code stay private. The linked case studies show how those systems work.
