@@ -1,0 +1,67 @@
+name: Bandboard local verification
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/bandboard.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: bandboard
+          MYSQL_USER: bandboard
+          MYSQL_PASSWORD: bandboard
+          MYSQL_ROOT_PASSWORD: local-root-only
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h localhost -ubandboard -pbandboard"
+          --health-interval=5s
+          --health-timeout=3s
+          --health-retries=20
+    env:
+      DB_HOST: 127.0.0.1
+      DB_PORT: 3306
+      DB_USER: bandboard
+      DB_PASSWORD: bandboard
+      DB_NAME: bandboard
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: capo689/Cornell
+          ref: 35f04f0b877430ce56497ce7f00452602b81f7cd
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm run test --workspace api -- --runInBand
+      - run: npm run test:e2e --workspace api -- --runInBand
+      - run: npm run test --workspace web -- --watch=false --browsers=ChromeHeadless
+      - run: npm audit --audit-level=high
+
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: capo689/Cornell
+          ref: 35f04f0b877430ce56497ce7f00452602b81f7cd
+          persist-credentials: false
+      - run: docker compose up --build -d
+      - run: ./scripts/verify-async-workflow.sh
+      - name: Capture service logs on failure
+        if: failure()
+        run: docker compose logs --no-color --tail=250
+      - name: Stop integration stack
+        if: always()
+        run: docker compose down -v
